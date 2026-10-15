@@ -9,7 +9,7 @@
 ╚═════╝ ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝ ╚═════╝
 ```
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=1200&color=22C55E&center=true&vCenter=true&width=720&lines=→+DevOps+%26+Platform+Engineering;→+80%2B+containers+%7C+OCI+%7C+On-Prem;→+SSO%2FOIDC+%7C+GitOps+%7C+Observability;→+CCM+Tecnologia+%7C+Ribeirão+Preto,+SP)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=1200&color=22C55E&center=true&vCenter=true&width=720&lines=→+DevOps+%26+Platform+Engineering;→+~100+containers+%7C+OCI+%7C+On-Prem;→+Self-service+dev+platform+%7C+GitOps;→+SSO%2FOIDC+%7C+Observability+%7C+PKI;→+CCM+Tecnologia+%7C+Ribeirão+Preto,+SP)](https://git.io/typing-svg)
 
 <br/>
 
@@ -28,13 +28,12 @@ bruno:
   degree: "B.Sc. Computer Science (in progress)"
 
   scale:
-    containers: "80+"
-    on_prem: "6 servers"
-    cloud: "Oracle Cloud Infrastructure"
+    containers: "~100"
+    servers: "7 (on-prem + OCI)"
     github_orgs: 4
 
   how_i_work: >
-    Most of my work starts without a spec — I design the plan,
+    Most of my work starts without a spec. I design the plan,
     align it with leadership and ship it end to end.
 ```
 
@@ -44,24 +43,15 @@ bruno:
 
 **DevOps & Cloud Intern · CCM Tecnologia** · *Aug 2025 → present*
 
-- 🐳 **Run 80+ containerized services** across a 6-server on-prem environment and OCI, with **Traefik** handling internal/external routing.
-- ☁️ **Design OCI infrastructure** — compartments, networking and IAM — managed as code with **Terraform**.
-- 🔐 **Implement SSO/OIDC with Authentik**, including JIT user provisioning and OAuth login for internal apps and Grafana.
-- ⚙️ **Build CI/CD and GitOps pipelines** with GitHub Actions and Komodo.
-- 🏛️ **Led the restructuring of 4 GitHub Organizations** — repositories, teams, permissions and access policies.
-- 📊 **Own observability** with Grafana, Prometheus and Zabbix, from infra alerts to live operational dashboards.
-- 🤖 **Automate internal operations** with n8n, PostgreSQL, Redis, APIs and Shell (onboarding flows, integrations, scheduled jobs).
-- 🧩 **Support the Zoho platform** (CRM, Desk, Cliq) and internal IT operations.
-- 🔑 Work with internal networking, certificates and **PKI**.
-
----
-
-## ─ projects
-
-| Project | What it is |
-|---|---|
-| **Oryx Flow** | Client & service management system for independent electricians (university team project) |
-| **Oryx Labs** | Brand identity — mark, wordmark and vector system |
+- 🚀 **Built a self-service dev platform** for a product team: isolated environment, automatic HTTPS per project, a compose template with docs, and automations for access and builds, so devs ship without opening tickets.
+- 🐳 **Run ~100 containerized services** across 7 servers (on-prem and OCI), deployed GitOps-style with **Komodo** and routed by **Traefik**.
+- ⚙️ **Automate server configuration with Ansible**: provisioning, Docker and host firewall rules.
+- 🔐 **Integrate internal apps with SSO/OIDC on Authentik.**
+- 📊 **Own observability** with Prometheus, Grafana, Alertmanager and Zabbix, from node metrics to alerts in chat.
+- 🛡️ **Work on infrastructure security** alongside the GRC team: environment isolation, certificates and **PKI**.
+- 🏛️ **Restructured 4 GitHub Organizations**: repositories, teams, permissions and access policies.
+- 🤖 **Automate internal operations** with n8n, PostgreSQL, Redis, APIs and Shell (onboarding flows, integrations, scheduled jobs, backups).
+- 🧩 **Support the Zoho platform** (CRM, Desk, Cliq) and its integrations.
 
 ---
 
@@ -71,10 +61,11 @@ bruno:
 
 ![OCI](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![Traefik](https://img.shields.io/badge/Traefik_Proxy-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![Komo.do](https://img.shields.io/badge/Komo.do-22C55E?style=flat-square&logo=serverfault&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 
 ### identity & security
 
@@ -87,12 +78,12 @@ bruno:
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Komo.do](https://img.shields.io/badge/Komo.do-22C55E?style=flat-square&logo=serverfault&logoColor=white)
 
 ### languages
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
@@ -109,9 +100,9 @@ bruno:
 
 ### systems
 
-![Fedora](https://img.shields.io/badge/Fedora-294172?style=flat-square&logo=fedora&logoColor=white)
 ![Oracle Linux](https://img.shields.io/badge/Oracle_Linux-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Arch](https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=black)
+![Fedora](https://img.shields.io/badge/Fedora-294172?style=flat-square&logo=fedora&logoColor=white)
+![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=black)
 
 ---
 
