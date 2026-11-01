@@ -1,13 +1,8 @@
 <div align="center">
 
-```text
-██████╗ ██████╗ ██╗   ██╗███╗   ██╗ ██████╗
-██╔══██╗██╔══██╗██║   ██║████╗  ██║██╔═══██╗
-██████╔╝██████╔╝██║   ██║██╔██╗ ██║██║   ██║
-██╔══██╗██╔══██╗██║   ██║██║╚██╗██║██║   ██║
-██████╔╝██║  ██║╚██████╔╝██║ ╚████║╚██████╔╝
-╚═════╝ ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝ ╚═════╝
-```
+# Bruno Ferreira
+
+**DevOps & Platform Engineering · Cloud Infrastructure · SRE**
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=1200&color=22C55E&center=true&vCenter=true&width=720&lines=→+DevOps+%26+Platform+Engineering;→+~100+containers+%7C+OCI+%7C+On-Prem;→+Self-service+dev+platform+%7C+GitOps;→+SSO%2FOIDC+%7C+Observability+%7C+PKI;→+CCM+Tecnologia+%7C+Ribeirão+Preto,+SP)](https://git.io/typing-svg)
 
@@ -17,6 +12,11 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bruno_Ferreira-22C55E?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/bruno-ferreira-s/)
 
 </div>
+<br/>
+
+**🎓 Google Student Ambassador** | **☁️ Oracle Cloud Certified** | **🤖 AWS GenAI**
+
+<br/>
 
 ---
 
@@ -30,7 +30,7 @@ bruno:
   scale:
     containers: "~100"
     servers: "7 (on-prem + OCI)"
-    github_orgs: 4
+    focus: "Infrastructure as Code, Security/GRC, Observability & AI applied to SRE"
 
   how_i_work: >
     Most of my work starts without a spec. I design the plan,
@@ -39,7 +39,7 @@ bruno:
 
 ---
 
-## ─ what I do
+## 🚀 What I do
 
 **DevOps & Cloud Intern · CCM Tecnologia** · *Aug 2025 → present*
 
@@ -52,6 +52,17 @@ bruno:
 - 🏛️ **Restructured 4 GitHub Organizations**: repositories, teams, permissions and access policies.
 - 🤖 **Automate internal operations** with n8n, PostgreSQL, Redis, APIs and Shell (onboarding flows, integrations, scheduled jobs, backups).
 - 🧩 **Support the Zoho platform** (CRM, Desk, Cliq) and its integrations.
+
+## 🚀 Featured Projects
+
+### 🧠 AI Incident Triage Agent — Gemma 4 E2B
+
+A local-first SRE tool that analyzes noisy Kubernetes, Traefik and PostgreSQL logs and returns structured JSON with the suspected root cause and corresponding runbook.
+
+- **Stack:** Python, Unsloth, QLoRA, Gemma 4.
+- **Engineering highlight:** Optimized for a consumer GPU with 8 GB of VRAM, with deterministic runbook validation and a fallback path for complex incidents.
+- **v6 evaluation:** 88% correct runbook selection and 94% severity accuracy in the project's reported evaluation.
+- 🔗 [GitHub](https://github.com/Brunovski3/gemma4-incident-triage) | 🤗 [Hugging Face](https://huggingface.co/Brunovski/gemma4-e2b-incident-triage)
 
 ---
 
@@ -86,7 +97,6 @@ bruno:
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 ### data & observability
@@ -102,40 +112,41 @@ bruno:
 
 ![Oracle Linux](https://img.shields.io/badge/Oracle_Linux-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![Fedora](https://img.shields.io/badge/Fedora-294172?style=flat-square&logo=fedora&logoColor=white)
-![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=black)
 
 ---
 
 ## ─ certifications
 
-### ☁️ cloud, devops & ai
-
+### ☁️ Cloud, DevOps & Infrastructure as Code (IaC)
+![Terraform](https://img.shields.io/badge/Terraform-Básico_ao_Avançado-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-Implementando_Infraestrutura-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Criando_e_Gerenciando-2496ED?style=flat-square&logo=docker&logoColor=white)
+![OCI AI Foundations](https://img.shields.io/badge/Oracle_Cloud-AI_Foundations_2026-F80000?style=flat-square&logo=oracle&logoColor=white)
+![OCI Foundations](https://img.shields.io/badge/Oracle_Cloud-Foundations_2025-F80000?style=flat-square&logo=oracle&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-Skills_Boost-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![GitHub Foundations](https://img.shields.io/badge/GitHub-Foundations-181717?style=flat-square&logo=github&logoColor=white)
-![OCI AI Foundations](https://img.shields.io/badge/Oracle_Cloud-AI_Foundations_Associate_2026-F80000?style=flat-square&logo=oracle&logoColor=white)
-![OCI Foundations](https://img.shields.io/badge/Oracle_Cloud-Foundations_Associate_2025-F80000?style=flat-square&logo=oracle&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-GenAI_·_AI_Agents-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Udemy-Kubernetes_Orchestration-A435F0?style=flat-square&logo=kubernetes&logoColor=white)
-
-### 🔐 security, compliance & data
-
-![Cisco](https://img.shields.io/badge/Cisco-Intro_to_Cybersecurity-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![FIAP](https://img.shields.io/badge/FIAP-Cybersecurity-ED1C24?style=flat-square&logo=fiap&logoColor=white)
-![DIO](https://img.shields.io/badge/DIO-Cybersecurity_Specialist-E4105D?style=flat-square&logoColor=white)
-![LGPD](https://img.shields.io/badge/Fundação_Bradesco-LGPD-CC092F?style=flat-square&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/Udemy-DBA_PostgreSQL-A435F0?style=flat-square&logo=postgresql&logoColor=white)
 
-### 🎓 fundamentals
+### 🤖 AI & Data
+![AWS GenAI](https://img.shields.io/badge/AWS-GenAI-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
+![AWS AI sem Limites](https://img.shields.io/badge/AWS-AI_sem_Limites-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
+![AWS Agentes de IA](https://img.shields.io/badge/AWS-A_Éra_dos_Agentes_de_IA-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 
-![Alura](https://img.shields.io/badge/Alura-Linux_LPI_Essentials-ED1C24?style=flat-square&logo=linux&logoColor=white)
-![Alura](https://img.shields.io/badge/Alura-ITIL_V4-ED1C24?style=flat-square&logoColor=white)
+### 📊 Observability & Automation
+![Prometheus](https://img.shields.io/badge/Prometheus_%26_Grafana-Monitoramento-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-Pipelines-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+### 🔒 Security, Compliance & GRC
+![Cisco](https://img.shields.io/badge/Cisco-Intro_to_Cybersecurity-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![FIAP](https://img.shields.io/badge/FIAP-Cybersecurity-ED1C24?style=flat-square&logo=fiap&logoColor=white)
+![LGPD](https://img.shields.io/badge/Fundação_Bradesco-LGPD-CC092F?style=flat-square&logoColor=white)
+
+### 📈 Agile & Fundamentals
+![Alura ITIL](https://img.shields.io/badge/Alura-ITIL_V4-ED1C24?style=flat-square&logoColor=white)
+![Alura Scrum](https://img.shields.io/badge/Alura-Scrum_%26_Kanban-ED1C24?style=flat-square&logoColor=white)
 ![CC50](https://img.shields.io/badge/Fundação_Estudar-CC50_Harvard-1A1A2E?style=flat-square&logo=edx&logoColor=white)
-![Ada](https://img.shields.io/badge/Santander_Tech+-Back--End-EC0000?style=flat-square&logo=santander&logoColor=white)
-
-**in progress:**
-![LINUXtips](https://img.shields.io/badge/LINUXtips-Descomplicando_Kubernetes-000000?style=flat-square&logo=linux&logoColor=white)
-
-**community:**
-![Google](https://img.shields.io/badge/Google-Student_Ambassador-4285F4?style=flat-square&logo=google&logoColor=white)
+![Linux](https://img.shields.io/badge/Alura-Linux_LPI_Essentials-ED1C24?style=flat-square&logo=linux&logoColor=white)
 
 ---
 
