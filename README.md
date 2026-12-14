@@ -4,17 +4,18 @@
 
 **DevOps & Platform Engineering · Cloud Infrastructure · SRE**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=1200&color=22C55E&center=true&vCenter=true&width=720&lines=→+DevOps+%26+Platform+Engineering;→+~100+containers+%7C+OCI+%7C+On-Prem;→+Self-service+dev+platform+%7C+GitOps;→+SSO%2FOIDC+%7C+Observability+%7C+PKI;→+CCM+Tecnologia+%7C+Ribeirão+Preto,+SP)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=1200&color=22C55E&center=true&vCenter=true&width=720&lines=→+DevOps+%26+Platform+Engineering;→+60%2B+apps+%7C+100%2B+containers+%7C+OCI;→+GitOps+Platform+%7C+2k%2B+deploys%2Fyear;→+SSO%2FOIDC+%7C+Observability+%7C+PKI+%7C+AIOps;→+CCM+Tecnologia+%7C+Ribeirão+Preto,+SP)](https://git.io/typing-svg)
 
 <br/>
 
 [![GitHub](https://img.shields.io/badge/-%40Brunovski3-22C55E?style=flat-square&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/Brunovski3)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bruno_Ferreira-22C55E?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/bruno-ferreira-s/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-bsantos.is--a.dev-22C55E?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0d1117)](https://bsantos.is-a.dev)
 
 </div>
 <br/>
 
-**🎓 Google Student Ambassador** | **☁️ Oracle Cloud Certified** | **🤖 AWS GenAI**
+**🎓 Google Student Ambassador (Gemini)** | **☁️ Oracle Cloud Certified** | **🏆 2x Quarter Highlight (2026)** | **🤖 AWS GenAI**
 
 <br/>
 
@@ -22,15 +23,18 @@
 
 ```yaml
 bruno:
-  role: "DevOps & Cloud Intern @ CCM Tecnologia (GRC team)"
+  role: "DevOps & Cloud Intern @ CCM Tecnologia (Internal Ops / GRC)"
   since: "Aug 2025"
   location: "Ribeirão Preto, SP — Brazil"
   degree: "B.Sc. Computer Science (in progress)"
+  recognition: "2x Quarter Highlight (2026)"
 
   scale:
-    containers: "~100"
-    servers: "7 (on-prem + OCI)"
-    focus: "Infrastructure as Code, Security/GRC, Observability & AI applied to SRE"
+    apps: "60+ in production"
+    containers: "100+ (OCI)"
+    deploys: "2k+/year (~300/month via GitOps)"
+    automations: "50+ n8n workflows"
+    focus: "Platform Engineering, IaC, Security/GRC, Observability & AIOps"
 
   how_i_work: >
     Most of my work starts without a spec. I design the plan,
@@ -43,19 +47,17 @@ bruno:
 
 **DevOps & Cloud Intern · CCM Tecnologia** · *Aug 2025 → present*
 
-- 🚀 **Built a self-service dev platform** for a product team: isolated environment, automatic HTTPS per project, a compose template with docs, and automations for access and builds, so devs ship without opening tickets.
-- 🐳 **Run ~100 containerized services** across 7 servers (on-prem and OCI), deployed GitOps-style with **Komodo** and routed by **Traefik**.
-- ⚙️ **Automate server configuration with Ansible**: provisioning, Docker and host firewall rules.
-- 🔐 **Integrate internal apps with SSO/OIDC on Authentik.**
-- 📊 **Own observability** with Prometheus, Grafana, Alertmanager and Zabbix, from node metrics to alerts in chat.
-- 🛡️ **Work on infrastructure security** alongside the GRC team: environment isolation, certificates and **PKI**.
-- 🏛️ **Restructured 4 GitHub Organizations**: repositories, teams, permissions and access policies.
-- 🤖 **Automate internal operations** with n8n, PostgreSQL, Redis, APIs and Shell (onboarding flows, integrations, scheduled jobs, backups).
-- 🧩 **Support the Zoho platform** (CRM, Desk, Cliq) and its integrations.
+- 🚀 **Built the internal deploy & GitOps platform from scratch** (**Komodo + Traefik + GitHub Actions**), powering **2k+ deploys/year (~300/month)** across **20+ repositories** — including a self-service dev environment with automatic HTTPS so devs ship without opening tickets.
+- ☁️ **Operate 60+ production apps and 100+ containers** on **Oracle Cloud Infrastructure (OCI)**, with internal/external routing via **Traefik**, edge protection via **Cloudflare WAF**, and high availability.
+- ⚙️ **Automate infrastructure and incident response with Ansible/AWX & Terraform**: provisioning, Docker, host firewall rules and server-by-server contingency plans.
+- 🔐 **Integrate internal apps with SSO/OIDC on Authentik** and work on infrastructure security alongside the GRC team (isolation, certificates and **PKI**).
+- 📊 **Own full-stack observability** with **Prometheus, Grafana, Loki, Alertmanager and Zabbix**, from node metrics and logs to chat alerts.
+- 🏛️ **Led the restructuring of 4 GitHub Organizations** across departments (standards, teams, permissions and access policies) and delivered internal training on **GitOps, CI/CD and AI**.
+- 🤖 **Automate internal operations & data flows** with **50+ n8n workflows**, **PostgreSQL**, **Redis**, Shell Scripts and **Deluge** scripts in the Zoho ecosystem (inventory, licensing, onboarding and API integrations).
 
-## 🚀 Featured Projects
+## 🧠 Featured Projects
 
-### 🧠 AI Incident Triage Agent — Gemma 4 E2B
+### AI Incident Triage Agent — Gemma 4 E2B
 
 A local-first SRE tool that analyzes noisy Kubernetes, Traefik and PostgreSQL logs and returns structured JSON with the suspected root cause and corresponding runbook.
 
@@ -73,7 +75,7 @@ A local-first SRE tool that analyzes noisy Kubernetes, Traefik and PostgreSQL lo
 ![OCI](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Traefik](https://img.shields.io/badge/Traefik_Proxy-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible%2FAWX-EE0000?style=flat-square&logo=ansible&logoColor=white)
 ![Komo.do](https://img.shields.io/badge/Komo.do-22C55E?style=flat-square&logo=serverfault&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
@@ -82,6 +84,7 @@ A local-first SRE tool that analyzes noisy Kubernetes, Traefik and PostgreSQL lo
 
 ![Authentik](https://img.shields.io/badge/Authentik-FD4B2D?style=flat-square&logo=authentik&logoColor=white)
 ![OpenID](https://img.shields.io/badge/OIDC-F78C40?style=flat-square&logo=openid&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_WAF-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 
 ### devops & automation
@@ -106,6 +109,7 @@ A local-first SRE tool that analyzes noisy Kubernetes, Traefik and PostgreSQL lo
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Loki](https://img.shields.io/badge/Grafana_Loki-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=flat-square&logo=zabbix&logoColor=white)
 
 ### systems
@@ -125,13 +129,14 @@ A local-first SRE tool that analyzes noisy Kubernetes, Traefik and PostgreSQL lo
 ![OCI Foundations](https://img.shields.io/badge/Oracle_Cloud-Foundations_2025-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-Skills_Boost-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![GitHub Foundations](https://img.shields.io/badge/GitHub-Foundations-181717?style=flat-square&logo=github&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub-Copilot-181717?style=flat-square&logo=githubcopilot&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Udemy-Kubernetes_Orchestration-A435F0?style=flat-square&logo=kubernetes&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/Udemy-DBA_PostgreSQL-A435F0?style=flat-square&logo=postgresql&logoColor=white)
 
 ### 🤖 AI & Data
 ![AWS GenAI](https://img.shields.io/badge/AWS-GenAI-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![AWS AI sem Limites](https://img.shields.io/badge/AWS-AI_sem_Limites-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
-![AWS Agentes de IA](https://img.shields.io/badge/AWS-A_Éra_dos_Agentes_de_IA-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
+![AWS Agentes de IA](https://img.shields.io/badge/AWS-A_Era_dos_Agentes_de_IA-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 
 ### 📊 Observability & Automation
 ![Prometheus](https://img.shields.io/badge/Prometheus_%26_Grafana-Monitoramento-E6522C?style=flat-square&logo=prometheus&logoColor=white)
