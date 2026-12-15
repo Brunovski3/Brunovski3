@@ -1,23 +1,22 @@
 <div align="center">
 
-# Bruno Ferreira
+# Bruno Santos
 
 **DevOps & Platform Engineering · Cloud Infrastructure · SRE**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=1200&color=22C55E&center=true&vCenter=true&width=720&lines=→+DevOps+%26+Platform+Engineering;→+60%2B+apps+%7C+100%2B+containers+%7C+OCI;→+GitOps+Platform+%7C+2k%2B+deploys%2Fyear;→+SSO%2FOIDC+%7C+Observability+%7C+PKI+%7C+AIOps;→+CCM+Tecnologia+%7C+Ribeirão+Preto,+SP)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=1200&color=22C55E&center=true&vCenter=true&width=640&lines=→+DevOps+%26+Platform+Engineering;→+60%2B+apps+%C2%B7+100%2B+containers+%C2%B7+OCI;→+GitOps+platform+%C2%B7+2k%2B+deploys%2Fyear;→+SSO%2FOIDC+%C2%B7+Observability+%C2%B7+PKI+%C2%B7+AIOps)](https://git.io/typing-svg)
 
 <br/>
 
 [![GitHub](https://img.shields.io/badge/-%40Brunovski3-22C55E?style=flat-square&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/Brunovski3)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bruno_Ferreira-22C55E?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/bruno-ferreira-s/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fbruno--ferreira--s-22C55E?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/bruno-ferreira-s/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-bsantos.is--a.dev-22C55E?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0d1117)](https://bsantos.is-a.dev)
 
+<br/>
+
+<sub>🎓 Google Student Ambassador (Gemini) · ☁️ Oracle Cloud Certified · 🏆 2× Quarter Highlight 2026 · 🤖 AWS GenAI</sub>
+
 </div>
-<br/>
-
-**🎓 Google Student Ambassador (Gemini)** | **☁️ Oracle Cloud Certified** | **🏆 2x Quarter Highlight (2026)** | **🤖 AWS GenAI**
-
-<br/>
 
 ---
 
@@ -31,10 +30,12 @@ bruno:
 
   scale:
     apps: "60+ in production"
-    containers: "100+ (OCI)"
+    containers: "100+ on OCI"
     deploys: "2k+/year (~300/month via GitOps)"
     automations: "50+ n8n workflows"
-    focus: "Platform Engineering, IaC, Security/GRC, Observability & AIOps"
+
+  focus: [Platform Engineering, IaC, Security/GRC, Observability, AIOps]
+  currently: "fine-tuning local LLMs for incident triage (Gemma 4 + MCP)"
 
   how_i_work: >
     Most of my work starts without a spec. I design the plan,
@@ -43,30 +44,37 @@ bruno:
 
 ---
 
-## 🚀 What I do
+## ─ experience
 
-**DevOps & Cloud Intern · CCM Tecnologia** · *Aug 2025 → present*
+**DevOps & Cloud Intern · CCM Tecnologia** — *Aug 2025 → present*
 
-- 🚀 **Built the internal deploy & GitOps platform from scratch** (**Komodo + Traefik + GitHub Actions**), powering **2k+ deploys/year (~300/month)** across **20+ repositories** — including a self-service dev environment with automatic HTTPS so devs ship without opening tickets.
-- ☁️ **Operate 60+ production apps and 100+ containers** on **Oracle Cloud Infrastructure (OCI)**, with internal/external routing via **Traefik**, edge protection via **Cloudflare WAF**, and high availability.
-- ⚙️ **Automate infrastructure and incident response with Ansible/AWX & Terraform**: provisioning, Docker, host firewall rules and server-by-server contingency plans.
-- 🔐 **Integrate internal apps with SSO/OIDC on Authentik** and work on infrastructure security alongside the GRC team (isolation, certificates and **PKI**).
-- 📊 **Own full-stack observability** with **Prometheus, Grafana, Loki, Alertmanager and Zabbix**, from node metrics and logs to chat alerts.
-- 🏛️ **Led the restructuring of 4 GitHub Organizations** across departments (standards, teams, permissions and access policies) and delivered internal training on **GitOps, CI/CD and AI**.
-- 🤖 **Automate internal operations & data flows** with **50+ n8n workflows**, **PostgreSQL**, **Redis**, Shell Scripts and **Deluge** scripts in the Zoho ecosystem (inventory, licensing, onboarding and API integrations).
+- 🚀 **Built the internal deploy & GitOps platform from scratch** (Komodo + Traefik + GitHub Actions) — **2k+ deploys/year (~300/month)** across **20+ repos**, with self-service dev environments and automatic HTTPS: devs ship without opening tickets.
+- ☁️ **Operate 60+ production apps and 100+ containers on OCI** — internal/external routing via Traefik, edge protection via Cloudflare WAF, high availability by design.
+- ⚙️ **Automate infrastructure & incident response** with Terraform and Ansible/AWX — provisioning, Docker rollout, host firewall rules and per-server contingency plans.
+- 🔐 **SSO/OIDC on Authentik** across internal apps; infrastructure hardening alongside the GRC team — isolation, certificates and internal **PKI**.
+- 📊 **Own full-stack observability** — Prometheus, Grafana, Loki, Alertmanager and Zabbix — from node metrics and logs to chat alerts.
+- 🏛️ **Restructured 4 GitHub Organizations** (standards, teams, least-privilege access) and delivered internal training on GitOps, CI/CD and AI.
+- 🤖 **50+ n8n workflows** automating internal ops and data flows with PostgreSQL, Redis, Shell and Deluge (Zoho) — inventory, licensing, onboarding and API integrations.
 
-## 🧠 Featured Projects
+## ─ featured project
 
-### AI Incident Triage Agent — Gemma 4 E2B
+### 🧠 AI Incident Triage Agent — Gemma 4 E2B
 
-A local-first SRE tool that analyzes noisy Kubernetes, Traefik and PostgreSQL logs and returns structured JSON with the suspected root cause and corresponding runbook.
+Local-first SRE agent: turns noisy Kubernetes, Traefik and PostgreSQL logs into strict JSON — root cause, severity and the exact mitigation runbook. No API costs, logs never leave the machine.
 
-- **Stack:** Python, Unsloth, QLoRA, Gemma 4.
-- **Engineering highlight:** Optimized for a consumer GPU with 8 GB of VRAM, with deterministic runbook validation and a fallback path for complex incidents.
-- **v6 evaluation:** 88% correct runbook selection and 94% severity accuracy in the project's reported evaluation.
-- 🔗 [GitHub](https://github.com/Brunovski3/gemma4-incident-triage) | 🤗 [Hugging Face](https://huggingface.co/Brunovski/gemma4-e2b-incident-triage)
+- **Pipeline:** raw logs → strict JSON → deterministic guardrail → MCP server → runbook `.md` — built to cut MTTR.
+- **Engineering:** QLoRA 4-bit via Unsloth on a single **RTX 4060 (8 GB VRAM)** — embedding offload + text-only loading, 87 min training, only 0.52% trainable params.
+- **Safety:** runbook validated against the real catalog (**34 incident classes / 7 subsystems**) before reaching MCP; fallback path for complex incidents. 100% valid JSON output.
+- **Eval:** fully held-out — 300 synthetic cases + 32 real chaos-lab log windows, never seen in training.
 
----
+| real chaos-lab logs (n=32) | base (zero-shot) | v6 |
+|:--|:-:|:-:|
+| correct runbook | 0% | **88%** |
+| severity accuracy | 28% | **94%** |
+| hallucinated runbooks | 100% | **12%** |
+
+[![GitHub](https://img.shields.io/badge/GitHub-Source_Code-22C55E?style=flat-square&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/Brunovski3/gemma4-incident-triage)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-Model_Card-22C55E?style=flat-square&logo=huggingface&logoColor=white&labelColor=0d1117)](https://huggingface.co/Brunovski/gemma4-e2b-incident-triage)
 
 ## ─ stack
 
@@ -93,7 +101,7 @@ A local-first SRE tool that analyzes noisy Kubernetes, Traefik and PostgreSQL lo
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
-### languages
+### languages & frameworks
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -117,50 +125,58 @@ A local-first SRE tool that analyzes noisy Kubernetes, Traefik and PostgreSQL lo
 ![Oracle Linux](https://img.shields.io/badge/Oracle_Linux-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![Fedora](https://img.shields.io/badge/Fedora-294172?style=flat-square&logo=fedora&logoColor=white)
 
----
-
 ## ─ certifications
 
-### ☁️ Cloud, DevOps & Infrastructure as Code (IaC)
+![OCI Foundations](https://img.shields.io/badge/Oracle_Cloud-Foundations_2025-F80000?style=flat-square&logo=oracle&logoColor=white&labelColor=0d1117)
+![OCI AI Foundations](https://img.shields.io/badge/Oracle_Cloud-AI_Foundations_2026-F80000?style=flat-square&logo=oracle&logoColor=white&labelColor=0d1117)
+![GitHub Foundations](https://img.shields.io/badge/GitHub-Foundations-181717?style=flat-square&logo=github&logoColor=white&labelColor=0d1117)
+![GitHub Copilot](https://img.shields.io/badge/GitHub-Copilot-181717?style=flat-square&logo=githubcopilot&logoColor=white&labelColor=0d1117)
+![AWS GenAI](https://img.shields.io/badge/AWS-GenAI-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white&labelColor=0d1117)
+
+<details>
+<summary><b>📚 coursework & continuous learning</b> — 15+ courses across cloud, AI, security & ops</summary>
+<br/>
+
+**cloud & IaC**
+
 ![Terraform](https://img.shields.io/badge/Terraform-Básico_ao_Avançado-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-Implementando_Infraestrutura-EE0000?style=flat-square&logo=ansible&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Criando_e_Gerenciando-2496ED?style=flat-square&logo=docker&logoColor=white)
-![OCI AI Foundations](https://img.shields.io/badge/Oracle_Cloud-AI_Foundations_2026-F80000?style=flat-square&logo=oracle&logoColor=white)
-![OCI Foundations](https://img.shields.io/badge/Oracle_Cloud-Foundations_2025-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-Skills_Boost-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![GitHub Foundations](https://img.shields.io/badge/GitHub-Foundations-181717?style=flat-square&logo=github&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub-Copilot-181717?style=flat-square&logo=githubcopilot&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Udemy-Kubernetes_Orchestration-A435F0?style=flat-square&logo=kubernetes&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/Udemy-DBA_PostgreSQL-A435F0?style=flat-square&logo=postgresql&logoColor=white)
 
-### 🤖 AI & Data
-![AWS GenAI](https://img.shields.io/badge/AWS-GenAI-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
+**AI & data**
+
 ![AWS AI sem Limites](https://img.shields.io/badge/AWS-AI_sem_Limites-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![AWS Agentes de IA](https://img.shields.io/badge/AWS-A_Era_dos_Agentes_de_IA-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 
-### 📊 Observability & Automation
+**observability & automation**
+
 ![Prometheus](https://img.shields.io/badge/Prometheus_%26_Grafana-Monitoramento-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-Pipelines-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-### 🔒 Security, Compliance & GRC
-![Cisco](https://img.shields.io/badge/Cisco-Intro_to_Cybersecurity-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![FIAP](https://img.shields.io/badge/FIAP-Cybersecurity-ED1C24?style=flat-square&logo=fiap&logoColor=white)
-![LGPD](https://img.shields.io/badge/Fundação_Bradesco-LGPD-CC092F?style=flat-square&logoColor=white)
+**security, compliance & GRC**
 
-### 📈 Agile & Fundamentals
-![Alura ITIL](https://img.shields.io/badge/Alura-ITIL_V4-ED1C24?style=flat-square&logoColor=white)
-![Alura Scrum](https://img.shields.io/badge/Alura-Scrum_%26_Kanban-ED1C24?style=flat-square&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-Intro_to_Cybersecurity-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![FIAP](https://img.shields.io/badge/FIAP-Cybersecurity-ED1C24?style=flat-square)
+![LGPD](https://img.shields.io/badge/Fundação_Bradesco-LGPD-CC092F?style=flat-square)
+
+**agile & fundamentals**
+
+![Alura ITIL](https://img.shields.io/badge/Alura-ITIL_V4-ED1C24?style=flat-square)
+![Alura Scrum](https://img.shields.io/badge/Alura-Scrum_%26_Kanban-ED1C24?style=flat-square)
 ![CC50](https://img.shields.io/badge/Fundação_Estudar-CC50_Harvard-1A1A2E?style=flat-square&logo=edx&logoColor=white)
 ![Linux](https://img.shields.io/badge/Alura-Linux_LPI_Essentials-ED1C24?style=flat-square&logo=linux&logoColor=white)
 
----
+</details>
 
 ## ─ activity
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Brunovski3&mode=weekly&theme=tokyonight&hide_border=true&border_radius=4&background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E" height="165px" />
+<img src="https://streak-stats.demolab.com?user=Brunovski3&mode=weekly&theme=tokyonight&hide_border=true&border_radius=4&background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E" height="165px" alt="GitHub streak stats" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Brunovski3&theme=tokyo-night&hide_border=true&area=true&area_color=22C55E&color=22C55E&line=22C55E&point=ffffff" width="95%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Brunovski3&theme=tokyo-night&hide_border=true&area=true&area_color=22C55E&color=22C55E&line=22C55E&point=ffffff" width="95%" alt="Contribution activity graph" />
 
 </div>
